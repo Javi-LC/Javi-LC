@@ -8,11 +8,7 @@ I’m a final-year student in the bilingual Computer Engineering programme at th
 
 I’ve led the community since 2020 and its technology rebuild since February 2026. I use member research and participation data to guide product decisions, and work on tools that help the team run contests, publish on Discord and understand community activity.
 
-<a href="https://github.com/Javi-LC/Minecraft-Espanol-showcase#product-walkthroughs"><img src="https://raw.githubusercontent.com/Javi-LC/Minecraft-Espanol-showcase/main/assets/visual/contest-compose.webp" width="520" alt="Minecraft Español contest editor with a live Discord preview and fictional competition data"></a>
-
-<sub>Contest workspace with demo data. The capture links to the product walkthroughs.</sub>
-
-## Independent projects
+## Featured projects
 
 **[Vectory](https://github.com/Javi-LC/Vectory-public)** · Vector editor for Windows and Android. I designed editing workflows for mouse and touch around the same document model, with undo, local recovery and renderer benchmarks.
 
