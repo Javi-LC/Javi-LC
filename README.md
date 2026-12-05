@@ -4,15 +4,13 @@
 
 I’m a final-year student in the bilingual Computer Engineering programme at the University of Castilla-La Mancha. I lead **Minecraft Español**, an international community of approximately **168,000 members**, and coordinate a team of **25**.
 
-## Featured case study
-
-### [Minecraft Español](https://github.com/Javi-LC/Minecraft-Espanol-showcase)
+## [Minecraft Español](https://github.com/Javi-LC/Minecraft-Espanol-showcase)
 
 I’ve led the community since 2020 and its technology rebuild since February 2026. I use member research and participation data to guide product decisions, and work on tools that help the team run contests, publish on Discord and understand community activity.
 
-<a href="https://github.com/Javi-LC/Minecraft-Espanol-showcase#product-walkthroughs"><img src="https://raw.githubusercontent.com/Javi-LC/Minecraft-Espanol-showcase/main/assets/visual/contest-compose.webp" width="640" alt="Minecraft Español contest editor with a live Discord preview and fictional competition data"></a>
+<a href="https://github.com/Javi-LC/Minecraft-Espanol-showcase#product-walkthroughs"><img src="https://raw.githubusercontent.com/Javi-LC/Minecraft-Espanol-showcase/main/assets/visual/contest-compose.webp" width="520" alt="Minecraft Español contest editor with a live Discord preview and fictional competition data"></a>
 
-<sub>Contest workspace, shown with demo data. Select the image to see the walkthroughs.</sub>
+<sub>Contest workspace with demo data. The capture links to the product walkthroughs.</sub>
 
 ## Independent projects
 
